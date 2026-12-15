@@ -3,7 +3,7 @@
 
 package:
   name: r-plm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6e33fac27d478738d3dec8d87b95ad4c55a33630609a75e031215a0e0b29dee1
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
